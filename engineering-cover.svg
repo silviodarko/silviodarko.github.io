@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Sílvio Henrique | Independent engineering</title><desc id="desc">Linux systems, local AI, automation and distributed infrastructure. An independent research and engineering portfolio.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080e1b"/><stop offset=".63" stop-color="#111c32"/><stop offset="1" stop-color="#251d42"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#70e6e0"/><stop offset="1" stop-color="#ab92ff"/></linearGradient>
+<radialGradient id="core"><stop stop-color="#aefaf2" stop-opacity=".95"/><stop offset=".38" stop-color="#69cbdc" stop-opacity=".65"/><stop offset="1" stop-color="#7774ec" stop-opacity=".08"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#afc4ef" stroke-opacity=".07"/></pattern>
+</defs><rect width="1200" height="630" fill="#0b1221"/><g transform="translate(0 120)">
+<rect x="1" y="1" width="1198" height="388" rx="23" fill="url(#bg)" stroke="#374763"/>
+<rect x="2" y="2" width="1196" height="386" rx="22" fill="url(#grid)"/>
+<g fill="none" stroke="#829be2" stroke-opacity=".32"><circle cx="948" cy="181" r="132"/><circle cx="948" cy="181" r="104" stroke-dasharray="3 8"/><path d="M948 49V313M816 181H1080M854 87L1042 275M854 275L1042 87"/><path d="M820 96L948 181L1080 103M817 268L948 181L1080 267" stroke="#71e3df" stroke-opacity=".66" stroke-width="2"/></g>
+<circle cx="948" cy="181" r="76" fill="url(#core)" stroke="#a2f1ee" stroke-opacity=".68"/>
+<circle cx="948" cy="181" r="42" fill="#15243b" stroke="#9fece6" stroke-width="2"/>
+<g fill="#132039" stroke="#8ed9e4" stroke-width="2"><rect x="801" y="77" width="38" height="38" rx="8"/><rect x="1061" y="84" width="38" height="38" rx="8"/><rect x="798" y="249" width="38" height="38" rx="8"/><rect x="1061" y="248" width="38" height="38" rx="8"/></g>
+<g fill="none" stroke="#d9fbff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M813 88h14v16h-14zM816 92h8M816 96h8"/><path d="M1070 95h20v13h-20zM1076 112h8"/><path d="M808 260l8 8-8 8M819 276h8"/><circle cx="1080" cy="267" r="8"/><path d="M1080 255v4m0 16v4m-12-12h4m16 0h4"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<circle cx="45" cy="41" r="4" fill="#75e7df"/><text x="59" y="46" font-size="14" font-weight="700" letter-spacing="2.8" fill="#82e6e0">INDEPENDENT ENGINEERING / BRAZIL</text>
+<text x="42" y="118" font-size="50" font-weight="700" fill="#f1f5ff">Sílvio Henrique</text>
+<text x="42" y="174" font-size="36" font-weight="700" fill="url(#accent)">Build systems. Connect intelligence.</text>
+<text x="44" y="215" font-size="21" fill="#bbcbe3">Linux · Local AI · Automation · Infrastructure</text>
+<path d="M44 245H715" stroke="#63769a" stroke-opacity=".5"/>
+<g font-size="15" font-weight="700" fill="#e0eaff"><text x="45" y="276">01 / SYSTEMS</text><text x="225" y="276">02 / INTELLIGENCE</text><text x="443" y="276">03 / ENGINEERING</text></g>
+<g font-size="14" fill="#9bafcb"><text x="45" y="299">SilvOS</text><text x="225" y="299">BitelinhoAI · UNITY</text><text x="443" y="299">Automation · Research</text></g>
+<text x="948" y="187" text-anchor="middle" font-size="16" font-weight="700" fill="#d9fffb">LOCAL</text>
+<text x="948" y="338" text-anchor="middle" font-size="12" letter-spacing="2.1" fill="#a4b4d6">CONNECTED SYSTEMS / CONCEPT</text>
+<text x="44" y="356" font-size="13" letter-spacing="1.8" fill="#9db0cf">OPEN PORTFOLIO  /  ACTIVE RESEARCH  /  DEVELOPMENT PREVIEW</text>
+</g><path d="M44 374H1156" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
+</g></svg>
